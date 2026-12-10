@@ -1,17 +1,24 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>TODO List</title>
-    </head>
-    <body>
-        <h1>TODO LIST PRACTICE 1</h1>
+
+<head>
+    <title>TODO List</title>
+    <link rel="stylesheet" href="styles/11-todo-list.css">
+</head>
+
+<body>
+    <h1>TODO LIST PRACTICE 1</h1>
+    <div class="css-todo-grid">
         <input placeholder="Todo name" class="todo-textbox-js">
+        <input type="date" class="todo-date">
         <button onclick="
         todoList();
         ">Add</button>
-        <div class="todo-items"></div>
+    </div>
+    <div class="todo-items css-grid"></div>
 
 
-        <script src="scripts/11-todo-list.js"></script>
-    </body>
+    <script src="scripts/11-todo-list.js"></script>
+</body>
+
 </html>
